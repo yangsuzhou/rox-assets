@@ -1,0 +1,75 @@
+﻿文件,页面,设计坐标x,设计坐标y,宽,高,建议像素,说明
+images/ui/logo-mark.png,全局,,,按高度 22 缩放,37x29,导航左上角 logo（白色 + 透明底）
+images/ui/logo-full.png,全局,,,按高度 23 缩放,140x24,页脚 logo
+images/models/menu-adamas.jpg,全局,160,120,160,160,480x480（1:1）,顶部 Models 下拉里的 ADAMAS 卡片
+images/models/menu-lava.jpg,全局,340,120,160,160,480x480（1:1）,顶部 Models 下拉里的 LAVA 卡片
+images/models/hero.webp,models,0,0,1920,1080,2560x1440,车型页首屏大图（棕车涉水）
+images/models/lava-block.webp,models,0,1050,1920,781,1920x781（设计稿整块导出）,LAVA 区块整幅背景图：白渐变 + 浅灰 LAVA 字 + 黑车 + 底部渐黑，一张图承担整块视觉
+images/models/life-a.webp,models,160,2136,960,540,1920x1080,Designed for Life（深色区）第 1 张：白车人物
+images/models/life-b.webp,models,160,2136,960,540,1920x1080,Designed for Life（深色区）第 2 张：沙滩冲浪
+images/models/life-c.webp,models,160,2136,960,540,1920x1080,Designed for Life（深色区）第 3 张：车顶帐篷（现素材 420x495 偏小，建议换 1920x1080）
+images/models/life-d.webp,models,160,2136,960,540,1920x1080,Designed for Life（深色区）第 4 张：露营白车
+images/models/band.webp,models,0,2940,1920,400,2560x534,通屏带（三处共用：2940 / 4380 / 5992），图上叠标题与副标
+images/models/pre-car.webp,models,196,5144,1016,457,1800x810（透明底）,"前装配置器主车图（透明底 PNG，压在 rgba(177,180,185,.2) 框上）"
+images/models/pre-interior.webp,models,196,5144,1016,457,1400x756,"前装 Interior Design 面板主图：米色座舱座椅（取自设计稿位图）"
+images/models/pre-interior-red.webp,models,196,5144,1016,457,1280x744,"前装 Interior Design 面板主图：选中玛瑙红内饰时切换的红色座舱座椅（直接平铺）"
+images/models/pre-a.webp,models,1316,5016,444,250,900x506,前装右栏内嵌滚动第 1 张（大灯）
+images/models/pre-b.webp,models,1316,5298,444,250,900x506,前装右栏内嵌滚动第 2 张（后杠）
+images/models/pre-c.webp,models,1316,5580,444,250,888x500,前装右栏内嵌滚动第 3 张（金色正脸涉水）
+前装右栏第 3 张,models,1316,5580,444,68,占位,第三张只露边缘（约 68px），现用 #ECECEC 灰块占位
+images/models/pre-car.webp,models,160,6608,1124,632,1800x810,后装舞台主车图（与前装一致：整车 contain 居中 + 360° 光标；post-car.webp 拖挂场景图降为备用）
+images/models/post-a.webp,models,1316,6608,444,250,1000x562,后装右栏内嵌滚动第 1 张（绿车涉水）
+images/models/post-b.webp,models,1316,6890,444,250,1000x508,后装右栏内嵌滚动第 2 张（车顶涉水）
+images/models/pre-b.webp,models,1316,7172,444,68,900x506,后装右栏第 3 张（复用后杠图，只露 68px 边缘，可继续下滚）
+images/models/thumb-01.webp,models,164,7333,210,118,600x338,后装缩略图 1：拖挂房车 luggage rack（选中态外框 218x126）
+images/models/thumb-02.webp,models,396,7333,210,118,600x338,后装缩略图 2：车顶货架 Towable RV
+images/models/thumb-03.webp,models,628,7333,210,118,600x338,后装缩略图 3：车内后视镜 Observation mirror
+images/models/album-01.webp,models,160,7723,784,588,1568x1176,LAVA Album 左列 1（后杠）
+images/models/album-02.webp,models,976,7723,784,440,1568x880,LAVA Album 右列 1（夕阳车尾）
+images/models/album-03.webp,models,160,8343,784,440,1568x880,LAVA Album 左列 2（前脸树枝）
+images/models/album-04.webp,models,976,8195,376,376,752x752,LAVA Album 右列 2（白车人物）
+images/models/album-05.webp,models,1384,8195,376,376,752x752,LAVA Album 右列 3（帐篷）
+images/models/album-06.webp,models,160,8815,376,376,752x752,LAVA Album 左列 3（绿车林间）
+images/models/album-07.webp,models,568,8815,376,376,752x752,LAVA Album 左列 4（内饰）
+images/models/album-08.webp,models,976,8603,784,440,1568x880,LAVA Album 右列 4（拖挂房车）
+images/models/album-09.webp,models,160,9223,784,440,1568x880,LAVA Album 左列 5（涉水）
+images/models/album-10.webp,models,976,9075,784,588,1568x1176,LAVA Album 右列 5（蓝车涉水）
+images/models/wheels/20-multi-spoke.png,models,164,5761,48,48,136x136（透明底）,配置器 WHEELS 面板轮毂 1：20" 银多辐（选中态）
+images/models/wheels/19-silver.png,models,236,5761,48,48,136x136（透明底）,配置器 WHEELS 面板轮毂 2：19" 银
+images/models/wheels/20-black.png,models,308,5761,48,48,136x136（透明底）,配置器 WHEELS 面板轮毂 3：20" 黑五辐
+images/models/wheels/19-black.png,models,380,5761,48,48,136x136（透明底）,配置器 WHEELS 面板轮毂 4：19" 深黑多辐（非黑车身禁用）
+images/models/colors/c1.png,models,164,5761,48,48,144x144（36x36 原稿放大）,前装 EXTERIOR 色板 1：香槟金（取自设计稿位图，非纯色块）
+images/models/colors/c2.png,models,236,5761,48,48,144x144（36x36 原稿放大）,前装 EXTERIOR 色板 2：森林绿（取自设计稿位图，非纯色块）
+images/models/colors/c3.png,models,308,5761,48,48,144x144（36x36 原稿放大）,前装 EXTERIOR 色板 3：石墨灰（取自设计稿位图，非纯色块）
+images/models/colors/c4.png,models,380,5761,48,48,144x144（36x36 原稿放大）,前装 EXTERIOR 色板 4：银白（取自设计稿位图，非纯色块）
+images/models/colors/c5.png,models,452,5761,48,48,144x144（36x36 原稿放大）,前装 EXTERIOR 色板 5：深空灰（取自设计稿位图，非纯色块）
+images/details/hero.webp,details,0,0,1920,1080,2560x1440,Details 首屏大图
+images/details/img-01.webp,details,160,1494,1032,688,2064x1376,左图右文 1（Gear Tunnel）
+images/details/img-02.webp,details,728,2242,1032,688,2064x1376,右图左文 2（储物格）
+images/details/img-03.webp,details,160,2990,1032,685,2064x1370,左图右文 3（车门承重）
+images/network/map.webp,network,0,0,1920,1093,2560x1457,全球经销商地图底图
+images/home/hero.webp,home,0,0,1920,1080,3344x1882,首页首屏轮播第 1 张 PC 端横图（雨雾森林 + 绿卫士侧 3/4）
+images/home/hero-a.webp,home,0,0,1920,1080,750x1624,首页首屏轮播第 1 张手机端竖图（水泥建筑露台 + 绿色卫士湿地）
+images/home/hero-b-pc.webp,home,0,0,1920,1080,1920x1080,首页首屏轮播第 2 张 PC 端横图（山顶山脊 + 金色卫士晚霞）
+images/home/hero-b.webp,home,0,0,1920,1080,750x1624,首页首屏轮播第 2 张手机端竖图（山顶山脊 + 金色卫士晚霞）
+images/home/vision-01.webp,home,160,1312,1032,688,2064x1376,OUR VISION 轮播第 1 张（8 张横向轮播，控件浮于图内右下）
+images/home/vision-02.webp,home,160,1312,1032,688,2064x1376,OUR VISION 轮播第 2 张（8 张横向轮播，控件浮于图内右下）
+images/home/vision-03.webp,home,160,1312,1032,688,2064x1376,OUR VISION 轮播第 3 张（8 张横向轮播，控件浮于图内右下）
+images/home/vision-04.webp,home,160,1312,1032,688,2064x1376,OUR VISION 轮播第 4 张（8 张横向轮播，控件浮于图内右下）
+images/home/vision-05.webp,home,160,1312,1032,688,2064x1376,OUR VISION 轮播第 5 张（8 张横向轮播，控件浮于图内右下）
+images/home/vision-06.webp,home,160,1312,1032,688,2064x1376,OUR VISION 轮播第 6 张（8 张横向轮播，控件浮于图内右下）
+images/home/vision-07.webp,home,160,1312,1032,688,2064x1376,OUR VISION 轮播第 7 张（8 张横向轮播，控件浮于图内右下）
+images/home/vision-08.webp,home,160,1312,1032,688,2064x1376,OUR VISION 轮播第 8 张（8 张横向轮播，控件浮于图内右下）
+images/home/dunes.webp,home,0,2120,1920,1080,3344x1882（现即此尺寸）,"25,000 KM DUAL GT JOURNEY 通屏大图（雪山河谷 + 车尾），PC 端横图保持不变"
+images/home/dunes-mob.webp,home,0,2120,1920,1080,750x1100,"25,000 KM 通屏大图手机端专用竖图（深色雪山河谷 + 卫士车尾），仅手机端引用"
+images/home/shining.webp,home,0,3200,1920,1020,2560x1440（现即此尺寸，可换 3840x2040 更清晰）,Glowing Adventures 通屏大图（银车 + 狗 + 木构建筑），PC 端横图保持不变
+images/home/shining-mob.webp,home,0,3200,1920,1020,750x1100,"Glowing Adventures 通屏大图手机端专用竖图（白色 Range Rover 正脸），仅手机端引用"
+images/home/model-adamas.webp,home,160,4340,784,441,1568x882,车型双卡左图 ADAMAS（现素材 680x383，可换同名更高清）
+images/home/model-lava.webp,home,976,4340,784,441,1568x882,车型双卡右图 LAVA（现素材 680x383，可换同名更高清）
+images/home/partner-1.webp,home,0,5003,1920,501,1920x501 起（现素材仅 998x338，1920 宽下有放大）,PARTNER WITH ROX 第一屏通幅（木墙建筑 + 棕车），PC 端横图保持不变
+images/home/partner-1-mob.webp,home,0,5003,1920,501,750x1100,"PARTNER WITH ROX 第一屏手机端专用竖图（金色卫士侧面），仅手机端引用"
+images/home/news-01.webp,home,160,5736,512,288,512x288,新闻卡 1 图（ON THE TRAIL，车顶架行李，PC/手机同图 16:9）
+images/home/news-02.webp,home,704,5736,512,288,512x288,新闻卡 2 图（TERRAIN INSIGHTS，白色车头特写，PC/手机同图 16:9）
+images/home/news-03.webp,home,1248,5736,512,288,512x288,新闻卡 3 图（PRODUCT STORIES，金色山脊晚霞，PC/手机同图 16:9）
+images/home/partner-cta.webp,home,0,6378,1920,501,2560x668,PARTNER WITH ROX 第二屏通幅（夕阳山脊 + 车尾），PC 端横图保持不变
+images/home/partner-cta-mob.webp,home,0,6378,1920,501,750x1100,"PARTNER WITH ROX 第二屏手机端专用竖图（深色岩石晚霞 + 卫士车尾），仅手机端引用"
