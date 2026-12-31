@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="36px" height="36px" viewBox="0 0 36 36" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>复制-白</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="画板" transform="translate(-278, -109)">
+            <g id="复制-白" transform="translate(278, 109)">
+                <g id="编组-17" transform="translate(5, 5)" stroke="#FFFFFF" stroke-width="1.85714286">
+                    <rect id="矩形" x="0.928571429" y="6.5" width="18.5714286" height="18.5714286"></rect>
+                    <polyline id="路径-2" points="5.57142857 5.57142857 5.57142857 -2.07142609e-16 26 0 26 20.4285714 20.4285714 20.4285714"></polyline>
+                </g>
+                <rect id="矩形" x="0" y="0" width="36" height="36"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

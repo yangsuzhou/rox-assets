@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>全屏-白</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="画板" transform="translate(-445, -33)">
+            <g id="编组-2" transform="translate(445, 33)">
+                <rect id="矩形" x="0" y="0" width="48" height="48"></rect>
+                <g id="编组-10" transform="translate(14, 14)" stroke="#FFFFFF">
+                    <polyline id="路径" points="10 0 20 0 20 10"></polyline>
+                    <polyline id="路径备份-2" transform="translate(5, 15) rotate(-180) translate(-5, -15)" points="0 10 10 10 10 20"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
