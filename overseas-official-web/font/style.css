@@ -1,0 +1,75 @@
+@font-face {
+    font-family: "rox-icon";
+    src: url("fonts/rox-icon.ttf") format("truetype"),
+        url("fonts/rox-icon.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}
+.ic, [class^="ic-"], [class*=" ic-"] {
+    /* Use !important to prevent extensions from overriding this font. */
+    font-family: "rox-icon" !important;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+
+    /* Better Font Rendering =========== */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+:root {
+    --ic-pc-rox-logo: "\f00c";
+    --ic-pc-x: "\f005";
+    --ic-pc-logo: "\f006";
+    --ic-pc-globe: "\f007";
+    --ic-pc-expand: "\f008";
+    --ic-pc-copy: "\f009";
+    --ic-pc-arrow-right2: "\f00a";
+    --ic-pc-arrow-right: "\f00b";
+    --ic-m-x: "\f000";
+    --ic-m-expand: "\f001";
+    --ic-m-copy: "\f002";
+    --ic-m-arrow-right2: "\f003";
+    --ic-m-arrow-right: "\f004";
+}
+.ic-pc-rox-logo:before {
+    content: var(--ic-pc-rox-logo);
+}
+.ic-pc-x:before {
+    content: var(--ic-pc-x);
+}
+.ic-pc-logo:before {
+    content: var(--ic-pc-logo);
+}
+.ic-pc-globe:before {
+    content: var(--ic-pc-globe);
+}
+.ic-pc-expand:before {
+    content: var(--ic-pc-expand);
+}
+.ic-pc-copy:before {
+    content: var(--ic-pc-copy);
+}
+.ic-pc-arrow-right2:before {
+    content: var(--ic-pc-arrow-right2);
+}
+.ic-pc-arrow-right:before {
+    content: var(--ic-pc-arrow-right);
+}
+.ic-m-x:before {
+    content: var(--ic-m-x);
+}
+.ic-m-expand:before {
+    content: var(--ic-m-expand);
+}
+.ic-m-copy:before {
+    content: var(--ic-m-copy);
+}
+.ic-m-arrow-right2:before {
+    content: var(--ic-m-arrow-right2);
+}
+.ic-m-arrow-right:before {
+    content: var(--ic-m-arrow-right);
+}

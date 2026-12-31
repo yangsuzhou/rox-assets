@@ -1,0 +1,17 @@
+<svg viewBox="0 0 16 16" width="32" height="32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        :root, .palette0 {
+            color: #dadada;
+            --color0: #fff;
+        }
+    </style>
+    <title>大区切换-黑</title>
+    <g id="pc_globe_大区切换-黑" fill="none" fill-rule="evenodd">
+        <g id="pc_globe_编组-3" stroke="currentColor" transform="translate(1 1)">
+            <circle id="pc_globe_椭圆形" cx="7" cy="7" r="6.5" />
+            <line id="pc_globe_路径-3" x1="0.538462" x2="13.461539" y1="7" y2="7" />
+            <path id="pc_globe_路径-3" d="M7 13.4615C3.4314 9.8929 3.4314 4.1071 7 0.5385v0 0" />
+            <path id="pc_globe_路径-3" d="M7 13.4615c3.5686-3.5686 3.5686-9.3544 0-12.923v0 0" />
+        </g>
+    </g>
+</svg>

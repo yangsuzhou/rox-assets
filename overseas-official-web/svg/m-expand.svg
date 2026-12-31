@@ -1,0 +1,17 @@
+<svg viewBox="0 0 48 48" width="32" height="32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        :root, .palette0 {
+            color: #dadada;
+            --color0: #fff;
+        }
+    </style>
+    <title>全屏-白</title>
+    <g id="m_expand_编组-2" fill="none" fill-rule="evenodd">
+        <g id="m_expand_编组" stroke-width="2" stroke="currentColor" transform="translate(14 14)">
+            <g id="m_expand_编组-10">
+                <polyline id="m_expand_路径" points="10 0 20 0 20 10" />
+                <polyline id="m_expand_路径备份-2" transform="rotate(-180 5 15)" points="0 10 10 10 10 20" />
+            </g>
+        </g>
+    </g>
+</svg>

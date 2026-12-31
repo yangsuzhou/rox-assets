@@ -1,0 +1,12 @@
+<svg viewBox="0 0 32 32" width="32" height="32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        :root, .palette0 {
+            color: #dadada;
+            --color0: #fff;
+        }
+    </style>
+    <title>箭头-黑</title>
+    <g id="m_arrow_right2_编组" fill="none" fill-rule="evenodd">
+        <polyline id="m_arrow_right2_路径-3" stroke-width="2" stroke="currentColor" points="10 4 22 15.784837 10 28" />
+    </g>
+</svg>

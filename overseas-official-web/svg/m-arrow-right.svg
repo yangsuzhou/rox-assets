@@ -1,0 +1,12 @@
+<svg viewBox="0 0 56 56" width="32" height="32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        :root, .palette0 {
+            color: #dadada;
+            --color0: #fff;
+        }
+    </style>
+    <title>按钮箭头-黑</title>
+    <g id="m_arrow_right_按钮箭头-黑" fill="none" fill-rule="evenodd">
+        <path id="m_arrow_right_形状结合" stroke-width="2" stroke="currentColor" d="M29.3333 17 40 27.5 29.3333 38M40 27.5H16" />
+    </g>
+</svg>
