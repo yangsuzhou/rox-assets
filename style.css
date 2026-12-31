@@ -20,6 +20,7 @@
     -moz-osx-font-smoothing: grayscale;
 }
 :root {
+    --ic-pc-rox-logo: "\f00c";
     --ic-pc-x: "\f005";
     --ic-pc-logo: "\f006";
     --ic-pc-globe: "\f007";
@@ -32,6 +33,9 @@
     --ic-m-copy: "\f002";
     --ic-m-arrow-right2: "\f003";
     --ic-m-arrow-right: "\f004";
+}
+.ic-pc-rox-logo:before {
+    content: var(--ic-pc-rox-logo);
 }
 .ic-pc-x:before {
     content: var(--ic-pc-x);
